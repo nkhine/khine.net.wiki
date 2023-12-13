@@ -1,8 +1,5 @@
 # AWS Architecture Platform Designs
 
-## Base accounts with Office 365 SSO
-![Base accounts](./images/base-BaseAccounts.drawio.png "Base accounts")
-
 ## Base builds workflow
 ![Base builds workflow](./images/base-BaseBuildsWorkflow.drawio.png "Base builds workflow")
 
