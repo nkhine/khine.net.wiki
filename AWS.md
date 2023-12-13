@@ -21,3 +21,6 @@ This workflow is designed to uphold GDPR compliance by safeguarding data within 
 
 ![Base Partner SftpS3 Workflow](./images/base-BasePartnerSftpS3Workflow.drawio.png "Base Partner SftpS3 Workflow")
 
+## Base Global EventBus CrossAccount Pattern
+
+![Base Global EventBus CrossAccount Pattern](./images/base-BaseGlobalEventBusCrossAccountPattern.drawio.png "Base Global EventBus CrossAccount Pattern")
