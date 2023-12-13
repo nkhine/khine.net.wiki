@@ -20,11 +20,11 @@
 curl https://qfkutwiza6.execute-api.eu-west-1.amazonaws.com/prod/dynamo -H 'X-Api-Key: ***' -d '{"prefix": "PRODUCTION_", "db_region": "eu-west-1", "regions": ["eu-west-3","eu-south-1"], "environment": "prod"}'
 ```
 Start a step function, to:
-a) access the region and list all the dynamoDB tables with prefix which was set in the post request
-b) for each table:
-    i. enable backup if it isn't enabled
-    ii. create a backup - https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DataExport.Requesting.html and export it to S3 (https://aws.amazon.com/premiumsupport/knowledge-center/back-up-dynamodb-s3/)
-    iii. wait for it to complete
+- access the region and list all the dynamoDB tables with prefix which was set in the post request
+-  for each table:
+    - enable backup if it isn't enabled
+    - create a backup - https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DataExport.Requesting.html and export it to S3 (https://aws.amazon.com/premiumsupport/knowledge-center/back-up-dynamodb-s3/)
+    - wait for it to complete
 
 ![DynamoDB Backup Restore Architecture](./images/base-BaseDynamoDBBackupRestoreArchitecture.drawio.png "DynamoDB Backup Restore Architecture")
 
