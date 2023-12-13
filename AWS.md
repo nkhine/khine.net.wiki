@@ -23,4 +23,10 @@ This workflow is designed to uphold GDPR compliance by safeguarding data within 
 
 ## Base Global EventBus CrossAccount Pattern
 
+See [Global EventBus CrossAccount Pattern][1] for the source code
+
+
 ![Base Global EventBus CrossAccount Pattern](./images/base-BaseGlobalEventBusCrossAccountPattern.drawio.png "Base Global EventBus CrossAccount Pattern")
+
+
+[1]: https://github.com/nkhine/centralised-bus
