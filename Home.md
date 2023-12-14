@@ -28,3 +28,7 @@ https://docs.aws.amazon.com/codebuild/latest/userguide/report-group-test-cases.h
 https://aws.amazon.com/blogs/compute/operating-lambda-using-cloudwatch-logs-insights/
 https://www.jeremydaly.com/how-to-tag-your-lambda-functions-for-smarter-serverless-applications/
 https://github.com/aws-solutions/aws-devops-monitoring-dashboard
+
+### Helpers
+
+https://github.com/awslabs/aws-lambda-web-adapter
