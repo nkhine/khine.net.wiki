@@ -1,5 +1,17 @@
 # Workflows
 
+## Speech to Text Transcription Workflow
+
+Audio file gets uploaded to S3 which triggers the transcription workflow.
+
+![Speech to Text Transcription Workflow](./images/base-BaseTranscriptionWorkflow.png "Speech to Text Transcription Workflow")
+	
+## Cognito Passwordless User Registration and Authentication
+
+Worflow used in registering users in AWS Cognito Pool
+
+![Cognito Passwordless User Registration and Authentication](./images/base-BaseCognitoPasswordlessWorkflow.png "Cognito Passwordless User Registration and Authentication")
+
 ## Restore ES Cluster in a different AWS Account
 
 - Initiate snapshot and record snapshot metadata in DynamoDb table (this is done in es-backup)
