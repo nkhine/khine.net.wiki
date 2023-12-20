@@ -32,3 +32,8 @@ https://github.com/aws-solutions/aws-devops-monitoring-dashboard
 ### Helpers
 
 https://github.com/awslabs/aws-lambda-web-adapter
+
+### GitHub Actions
+
+https://github.com/corymhall/cdk-diff-action
+https://github.com/nektos/act
