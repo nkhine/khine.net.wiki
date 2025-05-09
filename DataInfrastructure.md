@@ -52,7 +52,7 @@ Redesign around two fixed-size data structures: **Events** and **States**.
   - Adapter
 
 ### Infrastructure Overview
-![High level architecture](Data_Infra.drawio.png)
+![High level architecture](./images/Data_Infra.drawio.png)
 
 **S3 Tables** (Preview):
 - Central component for storing immutable event logs and state snapshots.
