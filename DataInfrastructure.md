@@ -114,7 +114,6 @@ Redesign around two fixed-size data structures: **Events** and **States**.
 
 ## References and Notes
 
-- https://github.com/Shieldpay/dashboard/blob/main/docs/db_schemas/analysis.md
 - LMAX: How to Do 100K TPS at <1ms Latency
 - 00210: Use EventBridge as Eventbus
 - [Amazon S3 Tables Announcement](https://aws.amazon.com/blogs/aws/new-amazon-s3-tables-storage-optimized-for-analytics-workloads)
