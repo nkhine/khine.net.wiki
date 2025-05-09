@@ -26,7 +26,13 @@ Resources:
 - Wazuh: [Installation Guide][1]
 - Steampipe: [Steampipe][2]
 
+## Security
+[Scan for security vulnerabilities and formatting errors][5]
+[GitHub Super Linter][6]
+
 [1]: https://documentation.wazuh.com/current/installation-guide/index.html
 [2]: https://hub.steampipe.io/
 [3]: https://aws.amazon.com/blogs/awsmarketplace/using-cudos-dashboard-visualizations-aws-marketplace-spend-visibility-optimization/
 [4]: https://pypi.org/project/cid-cmd/
+[5]: https://docs.aws.amazon.com/prescriptive-guidance/latest/best-practices-cdk-typescript-iac/security-formatting-best-practices.html
+[6]: https://github.com/marketplace/actions/super-linter
