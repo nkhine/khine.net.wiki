@@ -31,7 +31,7 @@ This ensures the system remains **secure, extensible, and compliant** with regul
 ## Decision
 
 ### Proposed Architecture Overview
-![Infra](./Payee.drawio.png "Payee Workflow Overview")
+![Infra](./images/Payee.drawio.png "Payee Workflow Overview")
 
 ### 1. Invitation and Session Initiation
 - Payees receive a secure link (or manually enter an invitation code).
